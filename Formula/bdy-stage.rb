@@ -1,9 +1,9 @@
 class BdyStage < Formula
   desc "Buddy cli"
   homepage "https://buddy.works"
-  url "https://es.buddy.works/bdy/stage/1.26.11/darwin-arm64.tar.gz"
-  sha256 "54248e4234039a6f170d0671a296c561a6191515e176e22cc5ea10189301dd0a"
-  version "1.26.11"
+  url "https://es.buddy.works/bdy/stage/1.26.13/darwin-arm64.tar.gz"
+  sha256 "91845d9e03472c6ad4e7a4a090b5a0b77896af987509a6892103885a3982be66"
+  version "1.26.13"
   def install
     bin.install "bdy"
   end
